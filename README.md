@@ -4,8 +4,8 @@
 
 # Hi, I'm Yu Dian 👋<br>你好，我是 Yu Dian
 
-**LLM Agents · RAG Engineering · Applied ML · Verification Automation**<br>
-大模型智能体 · 检索增强生成（RAG）工程 · 应用机器学习 · 验证自动化
+**AI Evaluation · AI for Science · AI Agents · Hardware Engineering**<br>
+AI 评测 · 科学智能 · 智能体 · 硬件工程
 
 [Personal Website](https://evelyn77yu.github.io)<br>
 [个人网站](https://evelyn77yu.github.io)
@@ -16,17 +16,19 @@
 
 ### `yudian.about()`<br>关于我
 
-My background is in electronics and PCB design. I now focus on how AI agents can help engineers debug systems and how to evaluate the reliability of their suggestions.<br>
-我有电子工程和 PCB 设计背景。目前，我关注如何用 AI 智能体辅助工程师调试系统，以及如何评估智能体给出的建议是否可靠。
+I draw on my PCB design experience to build benchmarks for AI agents. I’m interested in how reliably they can assist engineers with board design and chip verification.<br>
+我结合 PCB 设计经验，为 AI 智能体设计基准测试，评估它们在辅助电路板设计和芯片验证时的可靠性。
+
+In AI for Science, I study how models learn shared representations from brain MRI scans acquired with different contrasts.<br>
+在 AI for Science 方向，我研究模型如何从不同对比度的脑部 MRI 影像中学习共同的特征。
 
 ### `yudian.skills()`<br>技术能力
 
 | Area<br>技术方向 | Skills<br>技能 |
 |---|---|
-| 🤖 LLM Agents<br>大模型智能体 | Workflow design, tool use, human review<br>工作流设计、工具调用、人工审核 |
-| 📚 RAG & Context<br>检索增强与上下文工程 | Document retrieval, embeddings, context selection<br>文档检索、向量嵌入、上下文筛选 |
-| 🧪 Model Evaluation<br>模型评测 | Prompt design, benchmark tasks, error analysis<br>提示词设计、基准测试任务设计、错误分析 |
-| 🧠 Applied ML<br>应用机器学习 | Medical image preprocessing, representation learning<br>医学影像预处理、表征学习 |
+| 🧪 AI Evaluation<br>AI 评测 | Benchmark design, model comparison, failure analysis<br>基准测试设计、模型对比、失败案例分析 |
+| 🧠 AI for Science<br>科学智能 | Brain MRI preprocessing, self-supervised representation learning<br>脑部 MRI 影像预处理、自监督表征学习 |
+| 🤖 AI Agents<br>智能体 | Workflow design, tool use, human review<br>工作流设计、工具调用、人工审核 |
 | 🔧 Hardware Engineering<br>硬件工程 | PCB layout and routing, signal and power integrity analysis<br>PCB 布局布线、信号完整性与电源完整性分析 |
 
 ### `yudian.projects()`<br>项目方向
