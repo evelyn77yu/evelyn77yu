@@ -14,7 +14,7 @@ AI 评测 · 科学智能 · 智能体 · 硬件工程
 
 ---
 
-### `Yu.about()`<br>关于我
+### `yu.about()`<br>关于我
 
 I compare AI models on chip verification tasks and draw on my PCB design experience to benchmark agents on board design tasks.<br>
 我评测不同 AI 模型在芯片验证任务中的表现，也结合 PCB 设计经验，评估智能体完成电路板设计任务的能力。
@@ -25,7 +25,7 @@ I worked on an AI assistant built into a hardware control interface. I’m also 
 In AI for Science, I study how models learn shared representations from brain MRI scans acquired with different contrasts.<br>
 在 AI for Science 方向，我研究模型如何从不同对比度的脑部 MRI 影像中学习共同的特征。
 
-### `Yu.skills()`<br>技术能力
+### `yu.skills()`<br>技术能力
 
 | Area<br>技术方向 | Skills<br>技能 |
 |---|---|
@@ -34,7 +34,7 @@ In AI for Science, I study how models learn shared representations from brain MR
 | 🤖 AI Agents<br>智能体 | Context design for UI assistants, experimental agent workflows for chip verification<br>界面助手的上下文设计、芯片验证智能体工作流探索 |
 | 🔧 Hardware Engineering<br>硬件工程 | PCB layout and routing, signal and power integrity analysis<br>PCB 布局布线、信号完整性与电源完整性分析 |
 
-### `Yu.projects()`<br>项目方向
+### `yu.projects()`<br>项目方向
 
 - **Engineering Agents & Evaluation** — Chip verification models, experimental verification agents and PCB benchmarks<br>
   **工程 Agent 与评测** — 芯片验证模型评测与 Agent 探索、PCB 工程智能体评测
