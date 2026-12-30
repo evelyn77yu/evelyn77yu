@@ -7,8 +7,8 @@
 **AI Evaluation · AI for Science · AI Agents · Hardware Engineering**<br>
 AI 评测 · 科学智能 · 智能体 · 硬件工程
 
-[Personal Website](https://evelyn77yu.github.io)<br>
-[个人网站](https://evelyn77yu.github.io)
+[Personal Website](https://evelyn77yu.github.io/?lang=en)<br>
+[个人网站](https://evelyn77yu.github.io/?lang=zh)
 
 </div>
 
